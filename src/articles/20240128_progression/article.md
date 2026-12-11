@@ -2,7 +2,7 @@
 title: Alea iacta est
 description: Building a simpler PWA
 date: 2024-01-28
-updateDate: 2026-11-19
+updateDate: 2026-12-11
 evolution: 2
 urlbase: '/articles/20240128_progression/'
 previewImage: Digidies-Preview.png
@@ -75,6 +75,9 @@ Well, building more PWAs, and eventually consulting [Jeremy Keiths book on progr
 
 The update to digidice includes fluid typography, updates to typefaces and some improvements towards better accessibility.
 The link is a bit further up or on the previously added [tools selection](/webAppsIndex/). 
+
+## Update 2026.12.11
+This is a small update for better accessibility - the list with the past rolls is now a list with an overall better syntax. This also brings some preparation for potential future updates.
 
 ## Todos
 - accept enter to submit the dice building form

@@ -86,6 +86,15 @@ body {
     max-width: 1000px; /*576px;*/
     margin:0 auto;
     padding:var(--space-s) var(--space-m);/*0px 16px*/
+
+    display: flex; 
+    flex-direction: column;
+    /*min-height: 100%;*/
+    height: 100%;
+}
+
+.content {
+    flex-grow: 1;
 }
 
 h1, h2 {
@@ -153,6 +162,11 @@ label {
     color:var(--darkblue);
 }
 
+.historyLine::marker {
+    font-family:'slicer' !important;
+    color:var(--accent);
+}
+
 .historyItem {
     color:var(--accent);
 }
@@ -205,7 +219,8 @@ Stuff with the dice - Buttons built dynamically
     /*padding:0;*/
     padding-block:0; /*removes the padding of the button*/
 
-    font-family:'segunda';
+    /*TODO - will have to replace this eventually with a mechanism, that switches to text or icons based on content to be shown*/
+    font-family: 'miyconos'; /*'segunda';... this change allows to also show icons on the dice - there are also letters and nubmers in the icon-font*/
     font-size: var(--step-1); /*1.5em;*/
 
     display: flex;

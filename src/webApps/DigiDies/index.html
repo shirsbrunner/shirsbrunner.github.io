@@ -12,9 +12,12 @@
     <script src="app.js" defer></script> <!-- this starts the app-script, that subscribes the worker -->
   </head>
   <body class="flow">
-    <h1>DigiDice</h1>
+    <div>
+      <h1>DigiDice</h1>
+    </div>
     <!--<hr class="dotted">-->
     <!-- <h2>This is the App</h2> -->
+    <div class="content flow">
         <div id="sizeSelector" class="borderContainer">
           
             <div class="sameRowCondense">
@@ -75,10 +78,11 @@
         <div id="rollLog" class="hidden flow">
           <hr class="dotted">
           <h2>Roll History</h2>
-          <div id="history_lines"></div>
+          <ol id="history_lines" start="2" reversed></ol>
         </div>
         <!-- info-corner starts here -->
         <hr class="dotted">
+        </div>
         <div class="footer">
         <!-- info-corner starts here -->
           <button id="showInfo" class="button borderless" type="button">About</button>
