@@ -32,7 +32,14 @@ function buttonBuildDice(){
     var destinationDiceSize = manualDiceSize; 
   }
   else {
-    var destinationDiceSize = selectDiceSize; 
+    // TODO
+    // Check if number is lower than 1 or higher than 9999
+    // If yes: Show alert, highlight field. 
+    
+    // ELSE
+    var destinationDiceSize = selectDiceSize;
+    
+    
   }
 
   if (iconize === "none") {
@@ -160,10 +167,14 @@ function getRandomInt(max) {
   return Math.floor(Math.random() * max)+1;
 }
 
+var currentRollIndex = 0; /*this increments, when rolling dice - reset when removing dice*/
+
 /*responsible for the historyEntry. If all rolled: rollAll = true, singleDiceID: optional parameter*/
 function documentRolls(rollAll, singleDiceID="notadice"){
+  currentRollIndex += 1; /* increment the roll-index */
   var historyLines = document.getElementById("history_lines");
-  let historyItem = document.createElement("div");
+  historyLines.start = currentRollIndex; 
+  let historyItem = document.createElement("li");
   historyItem.className ="historyLine";
 
   var updateString = ""; 
@@ -188,7 +199,7 @@ function documentRolls(rollAll, singleDiceID="notadice"){
     }
   }
 
-  historyItem.innerHTML= "<span class='alien'>"+ getHumanTime(Date.now())+"</span>" +": "+ updateString;
+  historyItem.innerHTML= "<time class='alien'>"+ getHumanTime(Date.now())+"</time>" +": "+ updateString;
   historyLines.insertBefore(historyItem, historyLines.firstChild);
 
   //remove last if more than 10
