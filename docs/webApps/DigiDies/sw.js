@@ -2,7 +2,7 @@
 // but... what does it need to do? 
 // https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps/Tutorials/CycleTracker/Service_workers
 
-const VERSION = "v1.91"; //update this to increase version
+const VERSION = "v1.92"; //update this to increase version
 const CACHE_NAME = `DigiDice-${VERSION}`; //name of the cache, increases with version
 const assetsToCache = [ //stuff it should cache
     '.',
@@ -24,7 +24,8 @@ const assetsToCache = [ //stuff it should cache
     'fonts/Segunda-Bold.woff',
     'fonts/Segunda-Bold.woff2',
     'fonts/Slicer-Regular.woff',
-    'fonts/Slicer-Regular.woff2',    
+    'fonts/Slicer-Regular.woff2',
+    'css/reset.css',    
     'css/style.css'
 ]
 
